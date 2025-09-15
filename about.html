@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О компании - НКС</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=ABeeZee&family=Gilroy:wght@400;700&family=Montserrat:wght@400;700&family=Poppins:wght@700;800&family=Rubik:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <img src="img/header/logo.svg">
+                </a>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link">Главная страница</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link active">О компании</a></li>
+                        <li class="nav__item"><a href="service.html" class="nav__link">Сервис</a></li>
+                        <li class="nav__item"><a href="how-to-buy.html" class="nav__link">Как купить</a></li>
+                    </ul>
+                    
+                    <div class="header__buttons mobile-buttons">
+                        <a href="auth.html" class="button button--oval">Авторизоваться</a>
+                        <a href="register.html" class="button button--oval">Регистрация</a>
+                    </div>
+                </nav>
+                
+                <div class="header__buttons desktop-buttons">
+                    <a href="auth.html" class="button button--oval">Авторизоваться</a>
+                    <a href="register.html" class="button button--oval">Регистрация</a>
+                </div>
+                <div class="burger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-page">
+            <div class="container">
+                <div class="about-page__inner">
+                    <h1 class="about-page__title">О компании</h1>
+                    
+                    <div class="about-page__text">
+                        <p>Сервисный центр «НКС» занимается профессиональным ремонтом и обслуживанием компьютеров, ноутбуков, планшетов и смартфонов в Находке с 2009 года. Мы специализируемся на поставках оригинальных запчастей, комплектующих и аксессуаров для различной бытовой и цифровой техники. За годы работы нам удалось наладить надёжные связи с ведущими российскими и зарубежными поставщиками, включая прямые поставки из Москвы и Китая. Благодаря этому мы можем предложить нашим клиентам широкий выбор комплектующих для любых моделей устройств, а также обеспечить быстрое выполнение даже самых сложных ремонтов.</p>
+                        <p>В каталоге нашего сервисного центра вы всегда найдёте необходимые детали и аксессуары для телефонов, планшетов, ноутбуков и другой техники. Мы гарантируем высокое качество всех предлагаемых товаров и оказываемых услуг, индивидуальный подход и честные цены.</p>
+                    </div>
+                    
+                    <div class="about-page__content">
+                        <div class="about-page__image">
+                            <img src="img/about/work.png" width="635" height="480">
+                        </div>
+                        <div class="about-page__stats">
+                            <div class="about-page__stat-item">
+                                <div class="about-page__stat-value">15+ лет работы</div>
+                            </div>
+                            <div class="about-page__stat-item">
+                                <div class="about-page__stat-value">10+ опытных мастеров</div>
+                            </div>
+                            <div class="about-page__stat-item">
+                                <div class="about-page__stat-value">5 000+ товаров в каталоге</div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="contacts">
+            <div class="container">
+                <div class="contacts__inner">
+                    <h2 class="contacts__title">Наши контакты</h2>
+                    <p class="contacts__address-title">Наш адрес сервисного центра:</p>
+                    <div class="contacts__content">
+                        <div class="contacts__info">
+                            <div class="contacts__block">
+                                <h3 class="contacts__subtitle">Адрес:</h3>
+                                <p class="contacts__text">г. Находка, ул. Пограничная, 6</p>
+                            </div>
+                            <div class="contacts__block">
+                                <h3 class="contacts__subtitle">Телефон:</h3>
+                                <p class="contacts__text"><a href="tel:+79147095063">+7 (914) 709-59-63</a></p>
+                            </div>
+                            <div class="contacts__block">
+                                <h3 class="contacts__subtitle">Время работы:</h3>
+                                <p class="contacts__text">Пн-Пт: 10:00-18:00</p>
+                                <p class="contacts__text">Сб: 11:00-16:00</p>
+                                <p class="contacts__text">Воскресенье — выходной</p>
+                            </div>
+                        </div>
+                        <div class="contacts__map">
+                            <div id="map" style="width: 980px; height: 620px;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__top">
+                    <div class="footer__copyright">
+                        <p>© «НКС» Сервисный Центр 2009 - 2025</p>
+                        <p>Интернет-магазин и сервисный центр</p>
+                    </div>
+                    <div class="footer__contacts">
+                        <div class="footer__phone">
+                            <a href="tel:+79147095063" class="footer__phone-link">+7 (914) 709-50-63</a>
+                        </div>
+                        <div class="footer__address">
+                            <p>г.Находка, ул. Пограничная, 6</p>
+                            <p>Пн-Пт: 10:00-18:00, Сб: 11:00-16:00</p>
+                            <p class="footer__weekend">Воскресенье - выходной</p>
+                        </div>
+                    </div>
+                </div>
+                <nav class="footer__nav">
+                    <ul class="footer__nav-list">
+                        <li class="footer__nav-item"><a href="about.html" class="footer__nav-link">О компании</a></li>
+                        <li class="footer__nav-item"><a href="#" class="footer__nav-link">Доставка и оплата</a></li>
+                        <li class="footer__nav-item"><a href="#" class="footer__nav-link">Гарантия и возврат</a></li>
+                        <li class="footer__nav-item"><a href="#" class="footer__nav-link">Контакты</a></li>
+                        <li class="footer__nav-item"><a href="#" class="footer__nav-link">Личный кабинет</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer__payment">
+                <div class="footer__payment-item">
+                    <img src="img/footer/mastercard.svg" class="footer__payment-img">
+                </div>
+                <div class="footer__payment-item">
+                    <img src="img/footer/visa.svg" class="footer__payment-img">
+                </div>
+                <div class="footer__payment-item">
+                    <img src="img/footer/mir.svg" class="footer__payment-img">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=YOUR_API_KEY&lang=ru_RU" type="text/javascript"></script>
+    <script>
+        ymaps.ready(init);
+        function init(){
+            var myMap = new ymaps.Map("map", {
+                center: [42.8138, 132.8687],
+                zoom: 16
+            });
+            
+            var myPlacemark = new ymaps.Placemark([42.8138, 132.8687], {
+                hintContent: 'НКС Сервисный Центр',
+                balloonContent: 'г. Находка, ул. Пограничная, 6'
+            });
+            
+            myMap.geoObjects.add(myPlacemark);
+        }
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const burgerMenu = document.querySelector('.burger-menu');
+            const nav = document.querySelector('.nav');
+            
+            burgerMenu.addEventListener('click', function() {
+                burgerMenu.classList.toggle('active');
+                nav.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
